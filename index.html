@@ -75,4 +75,84 @@ const select=document.getElementById('language');
 select.addEventListener('change',()=>{const lang=select.value;document.documentElement.lang=lang;document.querySelectorAll('[data-'+lang+']').forEach(el=>{el.textContent=el.getAttribute('data-'+lang)});});
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
+
+<section id="document-checklist" style="padding:40px 20px;background:#f4f7fb;">
+  <div style="max-width:1000px;margin:auto;">
+    <h2 style="text-align:center;color:#123b66;">Document Checklist</h2>
+    <p style="text-align:center;">Check the required documents before applying.</p>
+
+    <div style="background:white;padding:20px;margin:15px 0;border-radius:10px;">
+      <h3>1. Driving Licence</h3>
+      <ul>
+        <li>Aadhaar Card</li>
+        <li>Address Proof</li>
+        <li>Age Proof</li>
+        <li>Passport Size Photograph</li>
+        <li>Mobile Number</li>
+      </ul>
+    </div>
+
+    <div style="background:white;padding:20px;margin:15px 0;border-radius:10px;">
+      <h3>2. Gazette / Name Change</h3>
+      <ul>
+        <li>Aadhaar Card</li>
+        <li>Address Proof</li>
+        <li>Passport Size Photograph</li>
+        <li>Name Change Affidavit</li>
+        <li>Old Name and New Name Details</li>
+      </ul>
+    </div>
+
+    <div style="background:white;padding:20px;margin:15px 0;border-radius:10px;">
+      <h3>3. Marriage Certificate</h3>
+      <ul>
+        <li>Aadhaar Cards of Both Partners</li>
+        <li>Age Proof of Both Partners</li>
+        <li>Address Proof</li>
+        <li>Wedding Photograph</li>
+        <li>Marriage Invitation Card (if available)</li>
+        <li>Witness ID Proofs</li>
+      </ul>
+    </div>
+
+    <div style="background:white;padding:20px;margin:15px 0;border-radius:10px;">
+      <h3>4. Income / Caste / Domicile Certificate</h3>
+      <ul>
+        <li>Aadhaar Card</li>
+        <li>Address Proof</li>
+        <li>Ration Card (if applicable)</li>
+        <li>Income Proof (for Income Certificate)</li>
+        <li>Caste Proof (for Caste Certificate)</li>
+        <li>Residence Proof (for Domicile Certificate)</li>
+      </ul>
+    </div>
+
+    <div style="background:white;padding:20px;margin:15px 0;border-radius:10px;">
+      <h3>5. PAN Card / Passport</h3>
+      <ul>
+        <li>Aadhaar Card</li>
+        <li>Address Proof</li>
+        <li>Date of Birth Proof</li>
+        <li>Passport Size Photograph (if required)</li>
+        <li>Existing PAN Card (for correction, if applicable)</li>
+      </ul>
+    </div>
+
+    <div style="background:white;padding:20px;margin:15px 0;border-radius:10px;">
+      <h3>6. Birth / Death Certificate</h3>
+      <ul>
+        <li>Hospital Record (if available)</li>
+        <li>Applicant Aadhaar Card</li>
+        <li>Address Proof</li>
+        <li>Parent ID Proof (for Birth Certificate)</li>
+        <li>Death Report (for Death Certificate)</li>
+      </ul>
+    </div>
+
+    <p style="text-align:center;color:#555;">
+      Note: Required documents may vary depending on the authority and application type.
+      Please confirm the final list before applying.
+    </p>
+  </div>
+</section>
 </body></html>
