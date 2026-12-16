@@ -194,4 +194,128 @@ document.getElementById('year').textContent=new Date().getFullYear();
 const language=document.getElementById('language');
 language.addEventListener('change',()=>{const lang=language.value;document.documentElement.lang=lang;document.querySelectorAll('[data-'+lang+']').forEach(el=>{el.textContent=el.getAttribute('data-'+lang)});});
 </script>
+
+<section id="document-checklist" style="padding:40px 20px;background:#f4f7fb;">
+  <div style="max-width:1000px;margin:auto;">
+    <h2 style="text-align:center;color:#123b70;">Document Checklist</h2>
+    <p style="text-align:center;">Check the required documents before applying for government services.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;">
+
+      <div class="check-card">
+        <h3>Driving Licence</h3>
+        <label><input type="checkbox"> Aadhaar Card / Address Proof</label>
+        <label><input type="checkbox"> Age Proof</label>
+        <label><input type="checkbox"> Passport Size Photos</label>
+        <label><input type="checkbox"> Learner Licence (if applicable)</label>
+        <label><input type="checkbox"> Application Form</label>
+      </div>
+
+      <div class="check-card">
+        <h3>Gazette / Name Change</h3>
+        <label><input type="checkbox"> Aadhaar Card</label>
+        <label><input type="checkbox"> Address Proof</label>
+        <label><input type="checkbox"> Passport Size Photos</label>
+        <label><input type="checkbox"> Name Change Affidavit</label>
+        <label><input type="checkbox"> Newspaper Publication (if required)</label>
+      </div>
+
+      <div class="check-card">
+        <h3>Marriage Certificate</h3>
+        <label><input type="checkbox"> Bride and Groom Aadhaar</label>
+        <label><input type="checkbox"> Age Proof of Both</label>
+        <label><input type="checkbox"> Address Proof</label>
+        <label><input type="checkbox"> Marriage Photos</label>
+        <label><input type="checkbox"> Witness ID Proofs</label>
+      </div>
+
+      <div class="check-card">
+        <h3>Income Certificate</h3>
+        <label><input type="checkbox"> Aadhaar Card</label>
+        <label><input type="checkbox"> Address Proof</label>
+        <label><input type="checkbox"> Income Proof</label>
+        <label><input type="checkbox"> Ration Card (if required)</label>
+        <label><input type="checkbox"> Self Declaration</label>
+      </div>
+
+      <div class="check-card">
+        <h3>Caste Certificate</h3>
+        <label><input type="checkbox"> Aadhaar Card</label>
+        <label><input type="checkbox"> Address Proof</label>
+        <label><input type="checkbox"> School Leaving Certificate</label>
+        <label><input type="checkbox"> Caste Proof / Family Documents</label>
+        <label><input type="checkbox"> Self Declaration</label>
+      </div>
+
+      <div class="check-card">
+        <h3>Domicile Certificate</h3>
+        <label><input type="checkbox"> Aadhaar Card</label>
+        <label><input type="checkbox"> Address Proof</label>
+        <label><input type="checkbox"> Residence Proof</label>
+        <label><input type="checkbox"> School / Birth Record</label>
+        <label><input type="checkbox"> Self Declaration</label>
+      </div>
+
+      <div class="check-card">
+        <h3>PAN Card</h3>
+        <label><input type="checkbox"> Aadhaar Card</label>
+        <label><input type="checkbox"> Date of Birth Proof</label>
+        <label><input type="checkbox"> Passport Size Photo (if applicable)</label>
+        <label><input type="checkbox"> Mobile Number</label>
+      </div>
+
+      <div class="check-card">
+        <h3>Passport</h3>
+        <label><input type="checkbox"> Aadhaar Card</label>
+        <label><input type="checkbox"> Address Proof</label>
+        <label><input type="checkbox"> Date of Birth Proof</label>
+        <label><input type="checkbox"> Passport Size Photos (if required)</label>
+        <label><input type="checkbox"> Previous Passport (if applicable)</label>
+      </div>
+
+      <div class="check-card">
+        <h3>Birth Certificate</h3>
+        <label><input type="checkbox"> Hospital Birth Record</label>
+        <label><input type="checkbox"> Parents' Aadhaar Cards</label>
+        <label><input type="checkbox"> Address Proof</label>
+        <label><input type="checkbox"> Application Form</label>
+      </div>
+
+      <div class="check-card">
+        <h3>Death Certificate</h3>
+        <label><input type="checkbox"> Hospital Death Report / Medical Certificate</label>
+        <label><input type="checkbox"> Deceased Person's ID Proof</label>
+        <label><input type="checkbox"> Applicant's ID Proof</label>
+        <label><input type="checkbox"> Address Details</label>
+      </div>
+
+    </div>
+
+    <p style="text-align:center;margin-top:25px;color:#555;">
+      Note: Document requirements may vary by applicant and government authority.
+      Please verify the latest official requirements before submission.
+    </p>
+  </div>
+</section>
+
+<style>
+.check-card {
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 2px 8px #00000012;
+}
+.check-card h3 {
+  color:#123b70;
+  margin-top:0;
+}
+.check-card label {
+  display:block;
+  margin:12px 0;
+  cursor:pointer;
+}
+.check-card input {
+  margin-right:8px;
+}
+</style>
 </body></html>
